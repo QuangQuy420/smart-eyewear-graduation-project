@@ -11,7 +11,7 @@ kích hoạt venv.
 
 ## 1. Chuẩn bị dữ liệu
 
-Kết quả của các bước này đã có sẵn trong `data/datasets/full-real/` (ngoài git), nên không cần chạy lại
+Kết quả của các bước này đã có sẵn trong `data/datasets/full-real/` (có trong git), nên không cần chạy lại
 trước khi huấn luyện.
 
 | # | Giai đoạn | Lệnh | Module |

@@ -1,0 +1,14 @@
+{
+  "catalog_source": "api",
+  "feature_schema_version": "rec-v1",
+  "n_catalog_products": 60,
+  "n_dropped": 0,
+  "n_events_used": 1398,
+  "n_negatives_per_positive": 20,
+  "price_band_edges": [
+    905000.0,
+    1840000.0,
+    4230000.0
+  ],
+  "seed": 42
+}

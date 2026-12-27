@@ -90,10 +90,10 @@ shortfall and the rejection reasons (see Q3 in the plan if `yaw_exceeded` reject
 
 | source | classes used | images | license |
 |---|---|---|---|
-| Kaggle `niten19/face-shape-dataset` | HEART, OBLONG, OVAL, ROUND, SQUARE | 1,000 per class | unclear -> research use only |
-| Kaggle `minhquangbui/face-shapes` (`kaggle_extra`) | DIAMOND only | 64 | not stated -> research use only |
-| Kaggle `lucifierx/face-shape-classification` (`kaggle_extra`) | DIAMOND only | 12 | not stated -> research use only |
-| Roboflow `face-detection-beautysense/face-shape-real-lagcm` v4 | DIAMOND only | 100 | CC BY 4.0 |
+| Kaggle [`niten19/face-shape-dataset`](https://www.kaggle.com/datasets/niten19/face-shape-dataset) | HEART, OBLONG, OVAL, ROUND, SQUARE | 1,000 per class | unclear -> research use only |
+| Kaggle [`minhquangbui/face-shapes`](https://www.kaggle.com/datasets/minhquangbui/face-shapes) (`kaggle_extra`) | DIAMOND only | 64 | not stated -> research use only |
+| Kaggle [`lucifierx/face-shape-classification`](https://www.kaggle.com/datasets/lucifierx/face-shape-classification) (`kaggle_extra`) | DIAMOND only | 12 | not stated -> research use only |
+| Roboflow [`face-detection-beautysense/face-shape-real-lagcm`](https://universe.roboflow.com/face-detection-beautysense/face-shape-real-lagcm) v4 | DIAMOND only | 100 | CC BY 4.0 |
 
 - A source's `keep_classes` limits which classes it adds; other class folders are ignored by
   `make manifest` (you may delete them from `data/inputs/raw/`, it changes nothing).
@@ -183,8 +183,12 @@ data/
   logs/
 ```
 
-Everything under `data/` and `.cache/` (images, landmarks, parquet, model) and `.env` is
-git-ignored; only code, config, docs and `reports/` are committed (`reports/README.md` indexes every
+Committed under `data/`: features, landmarks, splits, run models and the curated `manifest.csv`.
+Not committed: all face images (`inputs/raw/`, `inputs/curated/<CLASS>/`), scratch outputs (`sample`,
+`demo-check`, `logs/`), `.cache/` and `.env`. Get the source images with `make download` or from the
+URLs in the table above. The curated real images are copies of them: `inputs/curated/manifest.csv`
+maps each `file` to its `original_file` (`data/raw/...` = `data/inputs/raw/...`). The AI-generated
+images (`synth-*.jpg`) are not published; their landmarks and features are in `data/datasets/synth/` (`reports/README.md` indexes every
 training run; `make train evaluate ablation export` need `RUN_NAME=v<N>-<data>-<YYYYMMDD>`, which also puts the
 models in `data/runs/<RUN_NAME>/models/`).
 Thresholds, class map and seeds are in `face-shape/config.yaml`.

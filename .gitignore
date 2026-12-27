@@ -46,11 +46,20 @@ CLAUDE.md
 .images
 .agents
 AGENTS.md
-# ML pipeline artifacts (images, landmarks, parquet, model cache) - reports/ stays tracked
-ml/**/data/
+# ML data is tracked, except face images (download URLs: ml/README.md), scratch runs and the model cache
 ml/**/.cache/
-ml/**/*.parquet
+ml/face-shape/data/inputs/raw/
+ml/face-shape/data/inputs/curated/*/
+ml/face-shape/data/datasets/sample/
+ml/face-shape/data/runs/sample/
+ml/face-shape/data/runs/demo-check/
+ml/face-shape/data/logs/
+ml/recommendation/data/demo/
+ml/recommendation/data/smoke/
 
-tool-generate-image/*
+# Image generator: code + prompts are tracked; Google login cookies and generated images never are
+tool-generate-image/.gemini-profile/
+tool-generate-image/.gemini-profiles/
+tool-generate-image/output/
 
 docs/*

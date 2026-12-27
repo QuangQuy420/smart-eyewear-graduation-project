@@ -1,0 +1,143 @@
+{
+  "best": "xgbrank",
+  "models": {
+    "content": {
+      "calibration": null,
+      "label_definition": null,
+      "objective": "fixed formula",
+      "params": {},
+      "primary": false,
+      "val_ndcg@10": 0.3107856296529007
+    },
+    "lr": {
+      "calibration": {
+        "a": 0.8500117697708799,
+        "b": -3.9542961960026908,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "decision_function"
+      },
+      "label_definition": "label >= 2",
+      "objective": "binary",
+      "params": {
+        "C": 0.01,
+        "class_weight": "balanced",
+        "max_iter": 2000,
+        "scaler": "StandardScaler"
+      },
+      "primary": true,
+      "val_ndcg@10": 0.3555732432005455
+    },
+    "popularity": {
+      "calibration": null,
+      "label_definition": null,
+      "objective": "fixed formula",
+      "params": {},
+      "primary": false,
+      "val_ndcg@10": 0.2897356692100295
+    },
+    "rf": {
+      "calibration": {
+        "a": 43.423913235813636,
+        "b": -5.117024741897892,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "predict_proba_1"
+      },
+      "label_definition": "label >= 2",
+      "objective": "binary",
+      "params": {
+        "max_depth": 8,
+        "min_samples_leaf": 50,
+        "n_estimators": 200
+      },
+      "primary": true,
+      "val_ndcg@10": 0.3626702030798463
+    },
+    "xgb": {
+      "calibration": {
+        "a": 0.9095862760913312,
+        "b": -0.4192653700055892,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "margin"
+      },
+      "label_definition": "label >= 2",
+      "objective": "binary:logistic",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 300,
+        "subsample": 0.8,
+        "tree_method": "hist"
+      },
+      "primary": true,
+      "val_ndcg@10": 0.37114514816892796
+    },
+    "xgb_ge1": {
+      "calibration": {
+        "a": 0.9128676593422583,
+        "b": -0.2847998747320229,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "margin"
+      },
+      "label_definition": "label >= 1",
+      "objective": "binary:logistic",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 300,
+        "subsample": 0.8,
+        "tree_method": "hist"
+      },
+      "primary": false,
+      "val_ndcg@10": 0.37706344078653126
+    },
+    "xgb_ge3": {
+      "calibration": {
+        "a": 0.8458000282275553,
+        "b": -0.9772347465040083,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "margin"
+      },
+      "label_definition": "label >= 3",
+      "objective": "binary:logistic",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 4,
+        "n_estimators": 300,
+        "subsample": 0.8,
+        "tree_method": "hist"
+      },
+      "primary": false,
+      "val_ndcg@10": 0.36027500549139896
+    },
+    "xgbrank": {
+      "calibration": {
+        "a": 1.6506522283039458,
+        "b": -3.7862954903479227,
+        "fitted_on": "val",
+        "method": "sigmoid",
+        "raw_score": "margin"
+      },
+      "label_definition": "graded 0-4",
+      "objective": "rank:ndcg",
+      "params": {
+        "colsample_bytree": 0.8,
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "n_estimators": 300,
+        "subsample": 0.8,
+        "tree_method": "hist"
+      },
+      "primary": true,
+      "val_ndcg@10": 0.38163312901980495
+    }
+  },
+  "seed": 42
+}

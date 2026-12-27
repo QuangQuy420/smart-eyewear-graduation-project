@@ -42,8 +42,8 @@ and npm downloads, and the MediaPipe model for `face-processing-service`).
 docker compose exec sepay-listener sepay bank-account list
 2. Bắn giao dịch tiền vào, với đúng số tiền và nội dung trên trang đơn hàng:
 docker compose exec sepay-listener sepay sandbox simulate payment_in \
-  --bank-account 3ea39b50-f324-11f1-8895-0afffe87053b --amount 990000 \
-  --override content=DH73967207
+  --bank-account 3ea39b50-f324-11f1-8895-0afffe87053b --amount 3290000 \
+  --override content=DH04093965
 3. Xem webhook có về không:
 docker compose logs -f sepay-listener
 
