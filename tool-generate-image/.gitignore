@@ -1,0 +1,7 @@
+# Gemini web session = your Google login cookies. Never commit it.
+.gemini-profile/
+.gemini-profiles/
+.env
+.venv/
+__pycache__/
+output/

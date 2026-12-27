@@ -1,0 +1,8 @@
+{
+  "catalog_source": "api",
+  "days": 30,
+  "n_events": 1398,
+  "seed": 7,
+  "start_date": "2026-06-01T00:00:00+00:00",
+  "users": 200
+}

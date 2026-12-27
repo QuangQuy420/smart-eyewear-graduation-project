@@ -1,0 +1,155 @@
+{
+  "dataset_dir": "data/real/dataset",
+  "dataset_meta": {
+    "catalog_source": "api",
+    "feature_schema_version": "rec-v1",
+    "n_catalog_products": 60,
+    "n_dropped": 0,
+    "n_events_used": 1398,
+    "n_negatives_per_positive": 20,
+    "price_band_edges": [
+      905000.0,
+      1840000.0,
+      4230000.0
+    ],
+    "seed": 42
+  },
+  "feature_names_containing_face": [],
+  "feature_schema_version": "rec-v1",
+  "features_match_schema": true,
+  "interactions": "data/real/interactions.parquet",
+  "interactions_stats": {
+    "events_by_source": {
+      "simulator": 1398
+    },
+    "events_by_type": {
+      "ADD_TO_CART": 35,
+      "LIKE": 105,
+      "PURCHASE": 14,
+      "TRY_ON": 281,
+      "UNLIKE": 1,
+      "VIEW": 962
+    },
+    "events_per_user": {
+      "mean": 9.58,
+      "median": 8.0,
+      "p10": 2.0,
+      "p90": 19.0
+    },
+    "funnel": {
+      "counts": {
+        "ADD_TO_CART": 35,
+        "LIKE": 105,
+        "PURCHASE": 14,
+        "TRY_ON": 281,
+        "VIEW": 962
+      },
+      "step_ratio": {
+        "ADD_TO_CART/LIKE": 0.3333,
+        "LIKE/TRY_ON": 0.3737,
+        "PURCHASE/ADD_TO_CART": 0.4,
+        "TRY_ON/VIEW": 0.2921
+      },
+      "strictly_decreasing": true
+    },
+    "n_events": 1398,
+    "n_pairs": 830,
+    "n_products_interacted": 60,
+    "n_users": 146,
+    "sparsity": 0.9053,
+    "time_range": [
+      "2026-06-01T03:24:20.984965+00:00",
+      "2026-06-30T20:57:52.358814+00:00"
+    ]
+  },
+  "n_features": 63,
+  "personas": null,
+  "run_meta": null,
+  "splits": {
+    "eval_candidates": {
+      "groups": 119,
+      "labels": {
+        "0": 6355,
+        "1": 87,
+        "2": 29,
+        "3": 1,
+        "4": 2
+      },
+      "negatives_per_group": {
+        "max": 57,
+        "mean": 53.4,
+        "min": 43
+      },
+      "positives_per_group": [
+        1,
+        1
+      ],
+      "rows": 6474,
+      "users": 119
+    },
+    "test": {
+      "groups": 119,
+      "labels": {
+        "0": 2380,
+        "1": 87,
+        "2": 29,
+        "3": 1,
+        "4": 2
+      },
+      "negatives_per_group": {
+        "max": 20,
+        "mean": 20.0,
+        "min": 20
+      },
+      "positives_per_group": [
+        1,
+        1
+      ],
+      "rows": 2499,
+      "users": 119
+    },
+    "train": {
+      "groups": 592,
+      "labels": {
+        "0": 11840,
+        "1": 404,
+        "2": 163,
+        "3": 17,
+        "4": 8
+      },
+      "negatives_per_group": {
+        "max": 20,
+        "mean": 20.0,
+        "min": 20
+      },
+      "positives_per_group": [
+        1,
+        1
+      ],
+      "rows": 12432,
+      "users": 146
+    },
+    "val": {
+      "groups": 119,
+      "labels": {
+        "0": 2380,
+        "1": 80,
+        "2": 32,
+        "3": 3,
+        "4": 4
+      },
+      "negatives_per_group": {
+        "max": 20,
+        "mean": 20.0,
+        "min": 20
+      },
+      "positives_per_group": [
+        1,
+        1
+      ],
+      "rows": 2499,
+      "users": 119
+    }
+  },
+  "warnings": []
+}

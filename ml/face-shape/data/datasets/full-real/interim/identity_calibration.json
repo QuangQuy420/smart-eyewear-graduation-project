@@ -1,0 +1,12 @@
+{
+  "backend": "insightface",
+  "configured_threshold": 0.5,
+  "null_pairs": 19998,
+  "null_p1": 0.47617824553985955,
+  "null_p5": 0.8616451455509491,
+  "null_median": 0.9863053727700846,
+  "calibration_percentile": 1.0,
+  "suggested_threshold": 0.47617824553985955,
+  "threshold_used": 0.5,
+  "null_share_below_used": 0.010301030103010301
+}
